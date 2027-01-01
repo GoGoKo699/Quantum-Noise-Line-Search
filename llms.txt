@@ -1,0 +1,14 @@
+# When does feedback help a qubit find a fluctuating line?
+
+**The detector error floor controls the value of feedback.** One frequency among M candidates is present. Every shot draws fresh Gaussian sine and cosine amplitudes, couples through a bounded operator and returns a single bit flipped with probability q.
+
+- Start with [the main result](README.md) for scale and interpretation.
+- Use [the experiment and theorem](science/README.md) for precise assumptions.
+- [The operator-valued frequency budget and the detector floor](science/budget.md)
+- [How statistical evidence grows over batches](science/limits.md)
+- [Implementing matched filters and elimination](science/filters.md)
+- [Learning guide](learning/README.md) and [milestones](learning/milestones.md) connect the worked example to the proof.
+- [Sources](references/README.md) compare models and identify imported results.
+- [Verification](verification/README.md) lists deterministic checks. Use [the code](verification/check.py) to rerun them.
+
+The frequency stays fixed, the field amplitudes refresh independently, and only one noisy bit survives each shot. The rate measures interrogations under an ideal bounded envelope. It excludes pulse engineering and coherent storage across shots.
